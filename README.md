@@ -14,7 +14,7 @@ A passionate Software developer from Switzerland
 
 ### Connect with me:
 
-- [My-Website](https://kent-daneel.vercel.app/)
+
 - [LinkedIn](https://www.linkedin.com/in/kent-daneel-7639832a7/)
 
 ### Featured Projects
